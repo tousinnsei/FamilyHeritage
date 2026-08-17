@@ -1,0 +1,28 @@
+{
+  "name": "family-heritage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "数字家族历史纪念馆 - Digital Family Heritage & Memorial",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "setup": "npm run setup -w server",
+    "seed": "npm run seed -w server",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "dev": "concurrently -n server,web -c blue,green \"npm run dev:server\" \"npm run dev:web\"",
+    "build": "npm run build -w web",
+    "start": "npm run start -w server",
+    "backup": "npm run backup -w server",
+    "backup:auto": "npm run backup:auto -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true,
+    "esbuild@0.21.5": true
+  }
+}

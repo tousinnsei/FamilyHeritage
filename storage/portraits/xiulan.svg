@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f4ead8"/><stop offset="1" stop-color="#9a7b8a"/>
+</linearGradient></defs>
+<rect width="480" height="600" fill="url(#g)"/>
+<circle cx="240" cy="230" r="95" fill="#e8d9c0" stroke="#fdf9f0" stroke-width="6"/>
+<circle cx="240" cy="230" r="72" fill="#d9c4a4"/>
+<rect x="185" y="330" width="110" height="150" rx="30" fill="#d9c4a4" stroke="#fdf9f0" stroke-width="6"/>
+<text x="240" y="470" font-family="KaiTi,STKaiti,SimSun,serif" font-size="46" fill="#3a2c1d" text-anchor="middle">陈秀兰</text>
+<text x="240" y="520" font-family="SimSun,serif" font-size="24" fill="#5a4a34" text-anchor="middle">1904—1986</text>
+<rect x="330" y="80" width="70" height="70" fill="#6b4a2b" opacity="0.85"/>
+<text x="365" y="127" font-family="KaiTi,serif" font-size="34" fill="#fdf9f0" text-anchor="middle">张</text>
+</svg>
